@@ -3,7 +3,7 @@
 * [General](#general)
   * [Data Engineering General](#general-data-engineering)
   * [Big Data Resources](#big-data-resources)
-  * [Tech Blogs of Interest](#tech-blogs-of-interest
+  * [Tech Blogs of Interest](#tech-blogs-of-interest)
 * [Professional Development](#professional-development)
   * [Online Courses](#online-courses)
   * [General Coding Advice](#general-coding-advice)
