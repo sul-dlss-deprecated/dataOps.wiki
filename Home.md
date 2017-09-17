@@ -1,20 +1,20 @@
 # DataOps+ Reading List / Resources of Interest
 
 * [General](#general)
-  * [Data Engineering General](#data-engineering-general)
   * [Big Data Resources](#big-data-resources)
+  * [Data Engineering General](#data-engineering-general)
   * [Tech Blogs of Interest](#tech-blogs-of-interest)
 * [Professional Development](#professional-development)
-  * [Online Courses](#online-courses)
   * [General Coding Advice](#general-coding-advice)
+  * [Online Courses](#online-courses)
 * [Technologies](#technologies)
-  * [Spark](#spark)
-  * [Kafka](#kafka)
-  * [Kinesis](#kinesis)
   * [AWS Generally](#aws-generally)
   * [Data-forward API Design](#data-forward-api-design)
   * [Data Modeling](#data-modeling)
-  * [Scala & Java](#scala---java)
+  * [Kafka](#kafka)
+  * [Kinesis](#kinesis)
+  * [Scala & Java](#scala--java)
+  * [Spark](#spark)
 
 ## General
 
