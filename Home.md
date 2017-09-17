@@ -1,7 +1,7 @@
 # DataOps+ Reading List / Resources of Interest
 
 * [General](#general)
-  * [Data Engineering General](#general-data-engineering)
+  * [Data Engineering General](#data-engineering-general)
   * [Big Data Resources](#big-data-resources)
   * [Tech Blogs of Interest](#tech-blogs-of-interest)
 * [Professional Development](#professional-development)
