@@ -84,10 +84,15 @@
 
 - [Kafka vs Kinesis](https://blog.insightdatascience.com/ingestion-comparison-kafka-vs-kinesis-4c7f5193a7cd)
 - [AWS Cloudwatch to Kinesis](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Subscriptions.html)
+- [Firehose to ES via Kinesis](https://aws.amazon.com/blogs/database/send-apache-web-logs-to-amazon-elasticsearch-service-with-kinesis-firehose/)
 
 ### AWS (Generally)
 
 - [AWS Gateway](http://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
+- [Installing the cloud watch agent](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/QuickStartEC2Instance.html)
+- [Searching Logs gathered by AWS](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringLogData.html)
+- [Custom Metrics of CloudWatch](https://aws.amazon.com/blogs/aws/amazon-cloudwatch-user-defined-metrics/)
+- [CloudWatch to ES](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_ES_Stream.html)
 
 ### Scala & Java
 
