@@ -11,7 +11,10 @@
   * [Spark](#spark)
   * [Kafka](#kafka)
   * [Kinesis](#kinesis)
-  * [AWS](#aws)
+  * [AWS Generally](#aws--general-)
+  * [Data-forward API Design](#data-forward-api-design)
+  * [Data Modeling](#data-modeling)
+  * [Scala & Java](#scala---java)
 
 ## General
 
