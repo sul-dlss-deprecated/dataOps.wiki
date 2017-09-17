@@ -5,10 +5,9 @@
   * [Data Engineering General](#data-engineering-general)
   * [Tech Blogs of Interest](#tech-blogs-of-interest)
 * [Professional Development](#professional-development)
+  * [Data & Ethics](#data--ethics)
   * [General Coding Advice](#general-coding-advice)
   * [Online Courses](#online-courses)
-* [Data & Ethics](#data--ethics)
-  * [How we became machine readable](https://vimeo.com/233011125)
 * [Technologies](#technologies)
   * [AWS Generally](#aws-generally)
   * [Data-forward API Design](#data-forward-api-design)
@@ -54,6 +53,10 @@
 
 - [Clean Code Principles](https://blog.goyello.com/2013/01/21/top-9-principles-clean-code/)
 - [Good Post on Coding Approaches (OO vs Functional)](http://cs.lmu.edu/~ray/notes/paradigms/)
+
+### Data & Ethics
+
+- [How we became machine readable](https://vimeo.com/233011125)
 
 ## Technologies
 
