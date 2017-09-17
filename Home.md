@@ -7,6 +7,8 @@
 * [Professional Development](#professional-development)
   * [General Coding Advice](#general-coding-advice)
   * [Online Courses](#online-courses)
+* [Data & Ethics](#data--ethics)
+  * [How we became machine readable](https://vimeo.com/233011125)
 * [Technologies](#technologies)
   * [AWS Generally](#aws-generally)
   * [Data-forward API Design](#data-forward-api-design)
