@@ -85,6 +85,7 @@
 - [Kafka vs Kinesis](https://blog.insightdatascience.com/ingestion-comparison-kafka-vs-kinesis-4c7f5193a7cd)
 - [AWS Cloudwatch to Kinesis](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/Subscriptions.html)
 - [Firehose to ES via Kinesis](https://aws.amazon.com/blogs/database/send-apache-web-logs-to-amazon-elasticsearch-service-with-kinesis-firehose/)
+- [Blog post showing example of shipping using Kinesis Agent to Kinesis then Cloudwatch](https://aws.amazon.com/blogs/big-data/implement-serverless-log-analytics-using-amazon-kinesis-analytics/)
 
 ### AWS (Generally)
 
