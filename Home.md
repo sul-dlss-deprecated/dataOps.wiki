@@ -62,6 +62,14 @@
 
 ## Technologies
 
+### AWS (Generally)
+
+- [AWS Gateway](http://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
+- [Installing the cloud watch agent](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/QuickStartEC2Instance.html)
+- [Searching Logs gathered by AWS](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringLogData.html)
+- [Custom Metrics of CloudWatch](https://aws.amazon.com/blogs/aws/amazon-cloudwatch-user-defined-metrics/)
+- [CloudWatch to ES](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_ES_Stream.html)
+
 ### Data-forward API Design
 
 - [SWAGGER](https://swagger.io/)
@@ -80,11 +88,6 @@
 - [Catmandu, Perl modules for library-specific ETL needs](https://github.com/LibreCat/Catmandu/)
 - [ATTX Architecture Documentation, Natl University of Finland Project around Data Processing & ETL for RDF](https://attx-project.github.io/ATTX-Architecture-Overview.html)
 
-### Spark
-
-- [Step by step AWS Spot Instances Spark Spin-up](https://blog.insightdatascience.com/spinning-up-a-spark-cluster-on-spot-instances-step-by-step-e8ed14ebb3b)
-- [Spark Introduction / Insight Labs again](https://github.com/InsightDataScience/data-engineering-ecosystem/wiki/spark-intro) 
-
 ### Kafka 
 
 - [Kafka vs Kinesis](https://blog.insightdatascience.com/ingestion-comparison-kafka-vs-kinesis-4c7f5193a7cd)
@@ -96,16 +99,13 @@
 - [Firehose to ES via Kinesis](https://aws.amazon.com/blogs/database/send-apache-web-logs-to-amazon-elasticsearch-service-with-kinesis-firehose/)
 - [Blog post showing example of shipping using Kinesis Agent to Kinesis then Cloudwatch](https://aws.amazon.com/blogs/big-data/implement-serverless-log-analytics-using-amazon-kinesis-analytics/)
 
-### AWS (Generally)
-
-- [AWS Gateway](http://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
-- [Installing the cloud watch agent](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/QuickStartEC2Instance.html)
-- [Searching Logs gathered by AWS](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringLogData.html)
-- [Custom Metrics of CloudWatch](https://aws.amazon.com/blogs/aws/amazon-cloudwatch-user-defined-metrics/)
-- [CloudWatch to ES](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_ES_Stream.html)
-
 ### Scala & Java
 
 - [Python to Scala](https://wrobstory.gitbooks.io/python-to-scala/)
 - [99 Scala Problems](http://aperiodic.net/phil/scala/s-99/)
 - [Twitter Scala School](https://twitter.github.io/scala_school/)
+
+### Spark
+
+- [Step by step AWS Spot Instances Spark Spin-up](https://blog.insightdatascience.com/spinning-up-a-spark-cluster-on-spot-instances-step-by-step-e8ed14ebb3b)
+- [Spark Introduction / Insight Labs again](https://github.com/InsightDataScience/data-engineering-ecosystem/wiki/spark-intro) 
