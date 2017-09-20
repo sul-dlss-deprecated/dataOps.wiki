@@ -3,6 +3,7 @@
 * [General](#general)
   * [Big Data Resources](#big-data-resources)
   * [Data Engineering General](#data-engineering-general)
+  * [Article defining Data Scientists, Data Engineers, & Software Engineers](http://101.datascience.community/2016/11/28/data-scientists-data-engineers-software-engineers-the-difference-according-to-linkedin/)
   * [Tech Blogs of Interest](#tech-blogs-of-interest)
 * [Professional Development](#professional-development)
   * [Data & Ethics](#data--ethics)
