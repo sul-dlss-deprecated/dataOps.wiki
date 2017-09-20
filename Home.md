@@ -13,6 +13,7 @@
   * [AWS Generally](#aws-generally)
   * [Data-forward API Design](#data-forward-api-design)
   * [Data Modeling](#data-modeling)
+  * [ETL (Extract Transform Load)](#etl)
   * [Kafka](#kafka)
   * [Kinesis](#kinesis)
   * [Scala & Java](#scala--java)
@@ -71,6 +72,13 @@
 ### Data Modeling
 
 - [Deep dive book going into information systems data modeling](http://infocat.ucpel.tche.br/disc/mc/cmis.pdf)
+
+### ETL
+
+- [Awesome-ETL, curated list of ETL tools](https://github.com/pawl/awesome-etl)
+- [Catmandu Related Projects Page](https://github.com/LibreCat/Catmandu/wiki/Related-Projects)
+- [Catmandu, Perl modules for library-specific ETL needs](https://github.com/LibreCat/Catmandu/)
+- [ATTX Architecture Documentation, Natl University of Finland Project around Data Processing & ETL for RDF](https://attx-project.github.io/ATTX-Architecture-Overview.html)
 
 ### Spark
 
