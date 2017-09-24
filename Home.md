@@ -11,6 +11,7 @@
   * [Online Courses](#online-courses)
 * [Technologies](#technologies)
   * [AWS Generally](#aws-generally)
+    * Include Cloudwatch
   * [Data-forward API Design](#data-forward-api-design)
   * [Data Modeling](#data-modeling)
   * [ETL (Extract Transform Load)](#etl)
