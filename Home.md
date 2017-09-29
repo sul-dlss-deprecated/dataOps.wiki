@@ -92,7 +92,7 @@
 ### Kafka 
 
 - [Kafka vs Kinesis](https://blog.insightdatascience.com/ingestion-comparison-kafka-vs-kinesis-4c7f5193a7cd)
-- [Kafka's usage at NYT (blog post by Confluent folks)[https://www.confluent.io/blog/publishing-apache-kafka-new-york-times/]
+- [Kafka's usage at NYT](blog post by Confluent folks)[https://www.confluent.io/blog/publishing-apache-kafka-new-york-times/)
 - [Confluent Platform - leverages + expands Kafka](https://www.confluent.io/)
 
 ### Kinesis 
