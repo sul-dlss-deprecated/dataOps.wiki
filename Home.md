@@ -73,6 +73,7 @@
 
 ### Data-forward API Design
 
+- [OAS: OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification)
 - [SWAGGER](https://swagger.io/)
 - [YouTube API Design Docs](https://developers.google.com/youtube/v3/docs/)
 - [YouTube API Guide](https://developers.google.com/youtube/v3/guides/)
