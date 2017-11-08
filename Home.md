@@ -74,7 +74,7 @@
 
 ### AWS Development Tools
 
-- AWS Testing tools Code Inspection/Test Coverage:
+- AWS Code Inspection/Test Coverage (not limited to AWS):
   - [Landscape (only for Python)](https://landscape.io/)
   - [CodeClimate](https://codeclimate.com/)
   - [Coveralls.io](https://coveralls.io/)
