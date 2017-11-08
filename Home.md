@@ -72,23 +72,20 @@
 - [Custom Metrics of CloudWatch](https://aws.amazon.com/blogs/aws/amazon-cloudwatch-user-defined-metrics/)
 - [CloudWatch to ES](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_ES_Stream.html)
 
-### AWS Development Tools
+### AWS Microservices Development Tools
 
-- AWS Code Inspection/Test Coverage (not limited to AWS):
-  - [Landscape (only for Python)](https://landscape.io/)
-  - [CodeClimate](https://codeclimate.com/)
-  - [Coveralls.io](https://coveralls.io/)
-- AWS Mocking/stubbing tools: 
-  - [Local Stack: “A fully functional local AWS cloud stack. Develop and test your cloud apps offline!”](https://github.com/atlassian/localstack). Includes:
+AWS Mocking/stubbing tools: 
+
+- [Local Stack: "A fully functional local AWS cloud stack. Develop and test your cloud apps offline!"](https://github.com/atlassian/localstack) Includes:
   - [boto mock tool](https://github.com/spulec/moto)
   - [DynamoDB testing tool](https://github.com/mhart/dynalite)
   - [Kinesis testing tool](https://github.com/mhart/kinesalite)
-- AWS API Interface/UI testing:
-  - [Runscope - API Monitoring/Testing](https://www.runscope.com/)
-  - [Ghost Inspector - Web interface testing](https://ghostinspector.com/)
 
 ### Data-forward API Design
 
+- API Interface/UI testing:
+  - [Runscope - API Monitoring/Testing](https://www.runscope.com/)
+  - [Ghost Inspector - Web interface testing](https://ghostinspector.com/)
 - [OAS: OpenAPI Specification](https://github.com/OAI/OpenAPI-Specification)
 - [SWAGGER](https://swagger.io/)
 - [YouTube API Design Docs](https://developers.google.com/youtube/v3/docs/)
