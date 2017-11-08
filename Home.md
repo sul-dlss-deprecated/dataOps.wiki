@@ -12,6 +12,7 @@
 * [Technologies](#technologies)
   * [AWS Generally](#aws-generally)
     * Include Cloudwatch
+  * [AWS Development Tools](#aws-development-tools)
   * [Data-forward API Design](#data-forward-api-design)
   * [Data Modeling](#data-modeling)
   * [ETL (Extract Transform Load)](#etl)
@@ -70,6 +71,21 @@
 - [Searching Logs gathered by AWS](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/MonitoringLogData.html)
 - [Custom Metrics of CloudWatch](https://aws.amazon.com/blogs/aws/amazon-cloudwatch-user-defined-metrics/)
 - [CloudWatch to ES](http://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_ES_Stream.html)
+
+### AWS Development Tools
+
+- AWS Testing tools Code Inspection/Test Coverage:
+  - [Landscape (only for Python)](https://landscape.io/)
+  - [CodeClimate](https://codeclimate.com/)
+  - [Coveralls.io](https://coveralls.io/)
+- AWS Mocking/stubbing tools: 
+  - [Local Stack: “A fully functional local AWS cloud stack. Develop and test your cloud apps offline!”](https://github.com/atlassian/localstack). Includes:
+  - [boto mock tool](https://github.com/spulec/moto)
+  - [DynamoDB testing tool](https://github.com/mhart/dynalite)
+  - [Kinesis testing tool](https://github.com/mhart/kinesalite)
+- AWS API Interface/UI testing:
+  - [Runscope - API Monitoring/Testing](https://www.runscope.com/)
+  - [Ghost Inspector - Web interface testing](https://ghostinspector.com/)
 
 ### Data-forward API Design
 
